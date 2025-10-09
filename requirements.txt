@@ -22,3 +22,8 @@ openpyxl
 tabulate
 
 numpy-financial
+streamlit
+pandas
+openpyxl # Cần thiết để đọc file Excel (.xlsx)
+plotly # Dùng cho các biểu đồ trực quan
+google-genai
